@@ -60,8 +60,22 @@
 	  --contour-strong: rgba(60, 72, 80, 0.12);
     }
 
-    @media (prefers-color-scheme:dark) {
-    }
+	@media (prefers-color-scheme: dark) {
+	  :root {
+	    --bg: #12171a;
+	    --panel: rgba(27, 34, 39, 0.92);
+	    --text: #e4e0d6;
+	    --muted: #a7b0ad;
+	    --accent: #8fc75a;
+	    --border: #354047;
+	    --contour: rgba(214, 196, 150, 0.055);
+	    --contour-strong: rgba(214, 196, 150, 0.09);
+	  }
+
+	  a:link, a:visited, a:hover, a:active {
+	    color: var(--accent);
+	  }
+	}
 
 	/* no horizontal scroll */
 	html, body {
